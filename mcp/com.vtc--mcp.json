@@ -1,7 +1,7 @@
 {
   "serverId": "com.vtc/mcp",
   "date": "2026-12-24",
-  "version": "0.5.2",
+  "version": "0.5.3",
   "selfPublished": true,
   "config": {
     "type": "streamable-http",
