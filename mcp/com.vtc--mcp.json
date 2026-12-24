@@ -1,0 +1,26 @@
+{
+  "serverId": "com.vtc/mcp",
+  "date": "2026-12-24",
+  "version": "0.5.2",
+  "selfPublished": true,
+  "config": {
+    "type": "streamable-http",
+    "url": "https://mcp.vtc.com/mcp",
+    "oauth": {},
+    "serverKey": "vtc-spaces",
+    "notes": "Remote VTC Spaces MCP server hosted by VTC. Sign-in is required: the endpoint refuses requests that are not signed in. Sign in with VTC through OAuth: the client opens a browser for VTC sign-in with an email code and a Space picker, and each connection is scoped to one Space. For headless or CI use, a Space token from Developer Help can be sent as Authorization: Bearer <token> instead. Docs: https://vtc.com/developers"
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
